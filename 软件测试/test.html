@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>测试页面</title>
+    <script>
+        function checkLogin() {
+            var username = document.getElementById('username').value;
+            var password = document.getElementById('password').value;
+            var msg = document.getElementById('message');
+            if (username === 'admin' && password === '123') {
+                msg.innerHTML = '登录成功';
+                msg.style.color = 'green';
+            } else {
+                msg.innerHTML = '用户名或密码错误';
+                msg.style.color = 'red';
+            }
+        }
+    </script>
+</head>
+<body>
+    <h2>登录</h2>
+    <input type="text" id="username" placeholder="用户名">
+    <input type="password" id="password" placeholder="密码">
+    <button id="login" onclick="checkLogin()">登录</button>
+    <div id="message"></div>
+</body>
+</html>
